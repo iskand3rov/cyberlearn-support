@@ -1,0 +1,6 @@
+body { max-width: 42rem; margin: auto; padding: 2rem 1.4rem 4rem; font: 1.08rem/1.6 system-ui, sans-serif; background: #faf8f4; color: #241e36 }
+header { display: flex; justify-content: space-between; gap: 1rem; border-bottom: 2px solid #ffc487; padding-bottom: 1rem }
+h1,h2 { font-family: ui-serif, Georgia, serif; line-height: 1.15; margin: 1.4em 0 .5em }
+a { color: #623ab5; overflow-wrap: anywhere }
+p { margin: .6rem 0 }
+@media (prefers-color-scheme: dark) { body { background: #16131f; color: #faf7ff } a { color: #c6aeff } }
